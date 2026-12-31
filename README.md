@@ -1,42 +1,38 @@
 # Puzzleverse
 
-A minimalist, multi-mode puzzle game designed for mobile and desktop.
+A minimalist multi-mode puzzle game for mobile and desktop.
 
-## Game modes
+## Play locally
 
-- **Jigsaw** — sliding image-tile puzzles with move tracking.
-- **Word** — word searches and word challenges.
-- **Logic** — reasoning riddles and deduction puzzles.
-- **Numbers** — number-placement puzzles, including Sudoku.
-- **Mystery** — connected clues that unlock a larger puzzle.
+Open `index.html` in a modern browser. The app is a self-contained static website and does not require a build step, sign-in, paid APIs, or a backend.
+
+## Puzzle modes
+
+- **Jigsaw** — a sliding tile puzzle with move tracking.
+- **Wordplay** — themed word scrambles.
+- **Logic** — short reasoning riddles.
+- **Numbers** — a number-placement grid challenge.
+- **Mystery** — themed case-solving clues.
 
 ## Worlds
-
-Explore four themed collections:
 
 - Fantasy
 - Nature
 - Cyber
 - Ancient
 
-## Planned features
+## Features
 
-- Easy, medium, and hard difficulty levels
-- Daily challenges
-- Hints and scoring
-- Coins, streaks, and achievements
-- Saved games and local progress tracking
-- Responsive touch-friendly and desktop controls
-- Local browser persistence; no sign-in required
+- Responsive mobile and desktop layout
+- Theme/world selection
+- Hints and new-puzzle controls
+- Points and streak tracking
+- Progress stored locally in the browser
 
-## Development status
+## Deploy on Netlify
 
-This is the initial repository commit. The playable application source is being built separately in the Puzzleverse Netlify project and will be added here when that build is complete and its files are available.
+This is a static site. Set the publish directory to the repository root and leave the build command empty. The entry page is `index.html`.
 
-## Project goals
+## Status
 
-- Minimal, clean, accessible interface
-- Functional gameplay rather than static mockups
-- No paid APIs or mandatory account creation
-- One consistent hub for all five puzzle modes
-
+The initial playable web app is now included in the repository. More puzzle content and gameplay refinements can be added in future commits.
